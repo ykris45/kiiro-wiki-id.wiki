@@ -1,5 +1,7 @@
 # Cara Meningkatkan Jaminan
 
+### Di VPS Masternode (MN) Milik Anda
+
 1. Jalankan:  
 ```
 kiirocoin-cli evoznode status
